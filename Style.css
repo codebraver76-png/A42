@@ -1,0 +1,23 @@
+
+ body {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin-top: 80px;
+    background-color: #f2f2f2;
+ }
+h1 {
+  font-size: 60px;
+  margin-bottom: 20px;
+    }
+
+  button {
+    padding: 10px 20px;
+    font-size: 18px;
+    margin: 5px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+     }
+#Startbtn{ background: #28a745;  }
+#Stopbtn{ background: #dc3545; }
+#Resetbtn{ background: #007bff; }
